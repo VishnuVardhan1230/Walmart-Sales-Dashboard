@@ -1,4 +1,4 @@
-# Satvik's Walmart-Sales-Dashboard.
+# Vishnu's Walmart-Sales-Dashboard.
 
 ## Problem Statement
 
